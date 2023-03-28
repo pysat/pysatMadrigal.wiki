@@ -1,1 +1,2 @@
+- [v0.1.0](https://github.com/pysat/pysatMadrigal/wiki/v0.1.0)
 - [v0.0.4](https://github.com/pysat/pysatMadrigal/wiki/v0.0.4)
